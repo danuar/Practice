@@ -7675,3 +7675,100 @@ UnboundLocalError: local variable 'l_content' referenced before assignment
 2026-04-25 23:53:19,226 [INFO] pipeline: Цикл завершен. Записей: 10
 2026-04-25 23:53:19,227 [INFO] pipeline: Watchdog: обнаружено изменение в C:\Users\danua\PycharmProjects\Practice\actual_data.json
 2026-04-25 23:53:19,229 [DEBUG] pipeline: Запуск актуализации данных state={'error_trace': None, 'last_hash': 'ba169385260ac13c7446838fb4d09d27', 'metrics': {'status': 'Success', 'count': 10, 'delta': 0}, 'last_update': '23:53:19 25.04.2026'}
+2026-04-26 00:04:36,597 [INFO] pipeline: Обновление конфигурации из config.conf
+2026-04-26 00:04:36,597 [INFO] pipeline: Обновление конфигурации из config.conf
+2026-04-26 00:04:36,599 [INFO] pipeline: Watchdog для данных запущен: actual_data.json
+2026-04-26 00:04:36,599 [INFO] pipeline: Watchdog для данных запущен: actual_data.json
+2026-04-26 00:04:36,600 [INFO] pipeline: Watchdog для config.conf запущен
+2026-04-26 00:04:36,600 [INFO] pipeline: Watchdog для config.conf запущен
+2026-04-26 00:05:55,863 [INFO] pipeline: Обновление конфигурации из config.conf
+2026-04-26 00:05:55,863 [INFO] pipeline: Обновление конфигурации из config.conf
+2026-04-26 00:05:55,863 [INFO] pipeline: Обновление конфигурации из config.conf
+2026-04-26 00:05:55,866 [INFO] pipeline: Watchdog для данных запущен: actual_data.json
+2026-04-26 00:05:55,866 [INFO] pipeline: Watchdog для данных запущен: actual_data.json
+2026-04-26 00:05:55,866 [INFO] pipeline: Watchdog для данных запущен: actual_data.json
+2026-04-26 00:05:55,867 [INFO] pipeline: Watchdog для config.conf запущен
+2026-04-26 00:05:55,867 [INFO] pipeline: Watchdog для config.conf запущен
+2026-04-26 00:05:55,867 [INFO] pipeline: Watchdog для config.conf запущен
+2026-04-26 00:07:28,761 [INFO] pipeline: Обновление конфигурации из config.conf
+2026-04-26 00:07:28,761 [INFO] pipeline: Обновление конфигурации из config.conf
+2026-04-26 00:07:28,761 [INFO] pipeline: Обновление конфигурации из config.conf
+2026-04-26 00:07:28,761 [INFO] pipeline: Обновление конфигурации из config.conf
+2026-04-26 00:07:28,763 [INFO] pipeline: Watchdog для данных запущен: actual_data.json
+2026-04-26 00:07:28,763 [INFO] pipeline: Watchdog для данных запущен: actual_data.json
+2026-04-26 00:07:28,763 [INFO] pipeline: Watchdog для данных запущен: actual_data.json
+2026-04-26 00:07:28,763 [INFO] pipeline: Watchdog для данных запущен: actual_data.json
+2026-04-26 00:07:28,765 [INFO] pipeline: Watchdog для config.conf запущен
+2026-04-26 00:07:28,765 [INFO] pipeline: Watchdog для config.conf запущен
+2026-04-26 00:07:28,765 [INFO] pipeline: Watchdog для config.conf запущен
+2026-04-26 00:07:28,765 [INFO] pipeline: Watchdog для config.conf запущен
+2026-04-26 00:09:14,412 [INFO] pipeline: Остановка системы пользователем...
+2026-04-26 00:09:14,412 [INFO] pipeline: Все процессы завершены.
+2026-04-26 00:09:16,757 [INFO] pipeline: Обновление конфигурации из config.conf
+2026-04-26 00:09:16,759 [INFO] pipeline: Watchdog для данных запущен: actual_data.json
+2026-04-26 00:09:16,760 [INFO] pipeline: Watchdog для config.conf запущен
+2026-04-26 00:09:16,760 [INFO] pipeline: Планировщик запущен
+2026-04-26 00:09:18,381 [INFO] pipeline: Заглушка API запущена на 0.0.0.0:32400
+2026-04-26 00:09:18,381 [INFO] pipeline: Streamlit запущен с параметрами: ['streamlit', 'run', 'app.py', '--server.port=8096', '--browser.gatherUsageStats=false']
+2026-04-26 00:09:21,527 [INFO] pipeline: Обновление конфигурации из config.conf
+2026-04-26 00:09:21,529 [INFO] pipeline: Watchdog для данных запущен: actual_data.json
+2026-04-26 00:09:21,529 [INFO] pipeline: Watchdog для config.conf запущен
+2026-04-26 00:16:45,783 [INFO] pipeline: Остановка системы пользователем...
+2026-04-26 00:16:45,783 [INFO] pipeline: Все процессы завершены.
+2026-04-26 00:16:47,901 [INFO] pipeline: Обновление конфигурации из config.conf
+2026-04-26 00:16:47,903 [INFO] pipeline: Watchdog для данных запущен: actual_data.json
+2026-04-26 00:16:47,904 [INFO] pipeline: Watchdog для config.conf запущен
+2026-04-26 00:16:47,904 [INFO] pipeline: Планировщик запущен
+2026-04-26 00:16:49,521 [INFO] pipeline: Streamlit запущен с параметрами: ['streamlit', 'run', 'app.py', '--server.port=8096', '--browser.gatherUsageStats=false']
+2026-04-26 00:16:49,521 [INFO] pipeline: Заглушка API запущена на 0.0.0.0:1234
+2026-04-26 00:16:50,967 [INFO] pipeline: Обновление конфигурации из config.conf
+2026-04-26 00:16:50,969 [INFO] pipeline: Watchdog для данных запущен: actual_data.json
+2026-04-26 00:16:50,971 [INFO] pipeline: Watchdog для config.conf запущен
+2026-04-26 00:28:50,275 [INFO] pipeline: Остановка системы пользователем...
+2026-04-26 00:28:50,276 [INFO] pipeline: Все процессы завершены.
+2026-04-26 00:29:02,568 [INFO] pipeline: Обновление конфигурации из config.conf
+2026-04-26 00:29:02,570 [INFO] pipeline: Watchdog для данных запущен: actual_data.json
+2026-04-26 00:29:02,570 [INFO] pipeline: Watchdog для config.conf запущен
+2026-04-26 00:29:02,570 [INFO] pipeline: Планировщик запущен
+2026-04-26 00:29:03,400 [INFO] pipeline: Streamlit запущен с параметрами: ['streamlit', 'run', 'app.py', '--server.port=8096', '--browser.gatherUsageStats=false']
+2026-04-26 00:29:03,402 [INFO] pipeline: Заглушка API запущена на 0.0.0.0:1234
+2026-04-26 00:29:04,595 [INFO] pipeline: Обновление конфигурации из config.conf
+2026-04-26 00:29:04,595 [INFO] pipeline: Обновление конфигурации из config.conf
+2026-04-26 00:29:04,596 [INFO] pipeline: Watchdog для данных запущен: actual_data.json
+2026-04-26 00:29:04,596 [INFO] pipeline: Watchdog для config.conf запущен
+2026-04-26 00:30:46,202 [INFO] pipeline: Остановка системы пользователем...
+2026-04-26 00:30:46,202 [INFO] pipeline: Все процессы завершены.
+2026-04-26 00:30:47,296 [INFO] pipeline: Обновление конфигурации из config.conf
+2026-04-26 00:30:47,297 [INFO] pipeline: Watchdog для данных запущен: actual_data.json
+2026-04-26 00:30:47,298 [INFO] pipeline: Watchdog для config.conf запущен
+2026-04-26 00:30:47,298 [INFO] pipeline: Планировщик запущен
+2026-04-26 00:30:48,148 [INFO] pipeline: Заглушка API запущена на 0.0.0.0:1234
+2026-04-26 00:30:48,148 [INFO] pipeline: Streamlit запущен с параметрами: ['streamlit', 'run', 'app.py', '--server.port=8096', '--browser.gatherUsageStats=false']
+2026-04-26 00:30:49,576 [INFO] pipeline: Обновление конфигурации из config.conf
+2026-04-26 00:30:49,578 [INFO] pipeline: Watchdog для данных запущен: actual_data.json
+2026-04-26 00:30:49,579 [INFO] pipeline: Watchdog для config.conf запущен
+2026-04-26 00:34:37,946 [INFO] pipeline: Остановка системы пользователем...
+2026-04-26 00:34:37,946 [INFO] pipeline: Все процессы завершены.
+2026-04-26 00:34:40,239 [INFO] pipeline: Обновление конфигурации из config.conf
+2026-04-26 00:34:40,240 [INFO] pipeline: Watchdog для данных запущен: actual_data.json
+2026-04-26 00:34:40,241 [INFO] pipeline: Watchdog для config.conf запущен
+2026-04-26 00:34:40,241 [INFO] pipeline: Планировщик запущен
+2026-04-26 00:34:41,149 [INFO] pipeline: Streamlit запущен с параметрами: ['streamlit', 'run', 'app.py', '--server.port=8096', '--browser.gatherUsageStats=false']
+2026-04-26 00:34:41,150 [INFO] pipeline: Заглушка API запущена на 0.0.0.0:1234
+2026-04-26 00:34:42,317 [INFO] pipeline: Обновление конфигурации из config.conf
+2026-04-26 00:34:42,318 [INFO] pipeline: Watchdog для данных запущен: actual_data.json
+2026-04-26 00:34:42,318 [INFO] pipeline: Watchdog для config.conf запущен
+2026-04-26 00:35:01,281 [INFO] pipeline: Остановка системы пользователем...
+2026-04-26 00:35:01,281 [INFO] pipeline: Все процессы завершены.
+2026-04-26 00:35:39,878 [INFO] pipeline: Обновление конфигурации из config.conf
+2026-04-26 00:35:39,879 [INFO] pipeline: Watchdog для данных запущен: actual_data.json
+2026-04-26 00:35:39,880 [INFO] pipeline: Watchdog для config.conf запущен
+2026-04-26 00:39:12,945 [INFO] pipeline: Обновление конфигурации из config.conf
+2026-04-26 00:39:12,947 [INFO] pipeline: Watchdog для данных запущен: actual_data.json
+2026-04-26 00:39:12,947 [INFO] pipeline: Watchdog для config.conf запущен
+2026-04-26 00:39:12,947 [INFO] pipeline: Планировщик запущен
+2026-04-26 00:39:13,794 [INFO] pipeline: Заглушка API запущена на 0.0.0.0:1234
+2026-04-26 00:39:13,794 [INFO] pipeline: Streamlit запущен с параметрами: ['streamlit', 'run', 'app.py', '--server.port=8096', '--browser.gatherUsageStats=false']
+2026-04-26 00:39:14,941 [INFO] pipeline: Обновление конфигурации из config.conf
+2026-04-26 00:39:14,943 [INFO] pipeline: Watchdog для данных запущен: actual_data.json
+2026-04-26 00:39:14,943 [INFO] pipeline: Watchdog для config.conf запущен

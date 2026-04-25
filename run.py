@@ -38,13 +38,13 @@ def get_fake_data():
 # Runners
 def run_api():
     host = "0.0.0.0"
-    port = 8000
+    port = 1234
     logger.info(f"Заглушка API запущена на {host}:{port}")
     uvicorn.run(app, host=host, port=port, log_level="warning")
 
 def run_ui():
     import sys
-    sys.argv = ["streamlit", "run", "app.py", "--server.port=8501", "--browser.gatherUsageStats=false"]
+    sys.argv = ["streamlit", "run", "app.py", "--server.port=8096", "--browser.gatherUsageStats=false"]
     logger.info(f"Streamlit запущен с параметрами: {sys.argv}")
     stcli.main()
 
@@ -55,8 +55,11 @@ def run_scheduler():
     while True:
         try:
             interval = pipe.config.update_interval if pipe.config else 10
-            if time.time() - last_start < interval or (pipe.config.use_watchdog and not pipe.config.is_http):
+            if time.time() - last_start < interval:
                 time.sleep(min(1, max(0, interval - (time.time() - last_start))))
+                continue
+            if pipe.config.use_watchdog and not pipe.config.is_http:
+                time.sleep(1)
                 continue
             pipe.run_cycle()
             last_start = time.time()
@@ -64,6 +67,8 @@ def run_scheduler():
         except Exception as e:
             logger.critical(f"Планировщик упал: {e}")
             time.sleep(5)
+
+
 def run_all():
     """Запуск сразу всего ради удобство (не подходит для отладки)"""
     p_api = multiprocessing.Process(target=run_api, name="API", daemon=True)

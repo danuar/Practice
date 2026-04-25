@@ -16,7 +16,11 @@ st.markdown("""
 # Автообновление раз в 2 сек
 st_autorefresh(interval=2000, key="auto_refresh")
 
-pipe = DataPipeline()
+@st.cache_resource
+def get_pipeline():
+    return DataPipeline()
+
+pipe = get_pipeline()
 state = pipe.get_state()
 metrics = state.get('metrics', {})
 
@@ -107,14 +111,14 @@ with tab_diff:
 # --- ВКЛАДКА НАСТРОЕК ---
 with tab_config:
     # 1. Выбор типа источника
-    mode = st.radio("Тип источника", ["Сеть (URL)", "Локальный файл"], horizontal=True)
+    mode = st.radio("Тип источника", ["Сеть (URL)", "Локальный файл"], horizontal=True, index=1 - pipe.config.is_http)
 
     # 2. Логика источника
     current_source = pipe.config.source if pipe.config.source else ""
 
     if mode == "Сеть (URL)":
         # Убираем возможные остатки путей к файлам для чистоты ввода
-        display_source = current_source if current_source.startswith("http") else ""
+        display_source = current_source if current_source.startswith("http") else "http://localhost:32400/data"
         hint = "Введите полный URL (https://...)"
     else:
         # Если в конфиге пусто, предлагаем ваш стандартный файл-источник
